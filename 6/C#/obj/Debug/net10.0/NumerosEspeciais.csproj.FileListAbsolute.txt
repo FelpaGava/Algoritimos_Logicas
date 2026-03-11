@@ -1,0 +1,14 @@
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\bin\Debug\net10.0\NumerosEspeciais.exe
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\bin\Debug\net10.0\NumerosEspeciais.deps.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\bin\Debug\net10.0\NumerosEspeciais.runtimeconfig.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\bin\Debug\net10.0\NumerosEspeciais.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\bin\Debug\net10.0\NumerosEspeciais.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\obj\Debug\net10.0\NumerosEspeciais.GeneratedMSBuildEditorConfig.editorconfig
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\obj\Debug\net10.0\NumerosEspeciais.AssemblyInfoInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\obj\Debug\net10.0\NumerosEspeciais.AssemblyInfo.cs
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\obj\Debug\net10.0\NumerosEspeciais.csproj.CoreCompileInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\obj\Debug\net10.0\NumerosEspeciais.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\obj\Debug\net10.0\refint\NumerosEspeciais.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\obj\Debug\net10.0\NumerosEspeciais.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\obj\Debug\net10.0\NumerosEspeciais.genruntimeconfig.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\6\C#\obj\Debug\net10.0\ref\NumerosEspeciais.dll

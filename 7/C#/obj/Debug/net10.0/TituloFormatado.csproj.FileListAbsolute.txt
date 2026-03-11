@@ -1,0 +1,14 @@
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\bin\Debug\net10.0\TituloFormatado.exe
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\bin\Debug\net10.0\TituloFormatado.deps.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\bin\Debug\net10.0\TituloFormatado.runtimeconfig.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\bin\Debug\net10.0\TituloFormatado.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\bin\Debug\net10.0\TituloFormatado.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\obj\Debug\net10.0\TituloFormatado.GeneratedMSBuildEditorConfig.editorconfig
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\obj\Debug\net10.0\TituloFormatado.AssemblyInfoInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\obj\Debug\net10.0\TituloFormatado.AssemblyInfo.cs
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\obj\Debug\net10.0\TituloFormatado.csproj.CoreCompileInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\obj\Debug\net10.0\TituloFormatado.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\obj\Debug\net10.0\refint\TituloFormatado.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\obj\Debug\net10.0\TituloFormatado.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\obj\Debug\net10.0\TituloFormatado.genruntimeconfig.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\7\C#\obj\Debug\net10.0\ref\TituloFormatado.dll

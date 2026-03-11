@@ -1,0 +1,14 @@
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\bin\Debug\net10.0\CalcularX.exe
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\bin\Debug\net10.0\CalcularX.deps.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\bin\Debug\net10.0\CalcularX.runtimeconfig.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\bin\Debug\net10.0\CalcularX.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\bin\Debug\net10.0\CalcularX.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\obj\Debug\net10.0\CalcularX.GeneratedMSBuildEditorConfig.editorconfig
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\obj\Debug\net10.0\CalcularX.AssemblyInfoInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\obj\Debug\net10.0\CalcularX.AssemblyInfo.cs
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\obj\Debug\net10.0\CalcularX.csproj.CoreCompileInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\obj\Debug\net10.0\CalcularX.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\obj\Debug\net10.0\refint\CalcularX.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\obj\Debug\net10.0\CalcularX.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\obj\Debug\net10.0\CalcularX.genruntimeconfig.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\4\C#\obj\Debug\net10.0\ref\CalcularX.dll

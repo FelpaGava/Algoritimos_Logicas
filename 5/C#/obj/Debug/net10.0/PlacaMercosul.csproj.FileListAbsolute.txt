@@ -1,0 +1,14 @@
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\bin\Debug\net10.0\PlacaMercosul.exe
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\bin\Debug\net10.0\PlacaMercosul.deps.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\bin\Debug\net10.0\PlacaMercosul.runtimeconfig.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\bin\Debug\net10.0\PlacaMercosul.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\bin\Debug\net10.0\PlacaMercosul.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\obj\Debug\net10.0\PlacaMercosul.GeneratedMSBuildEditorConfig.editorconfig
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\obj\Debug\net10.0\PlacaMercosul.AssemblyInfoInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\obj\Debug\net10.0\PlacaMercosul.AssemblyInfo.cs
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\obj\Debug\net10.0\PlacaMercosul.csproj.CoreCompileInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\obj\Debug\net10.0\PlacaMercosul.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\obj\Debug\net10.0\refint\PlacaMercosul.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\obj\Debug\net10.0\PlacaMercosul.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\obj\Debug\net10.0\PlacaMercosul.genruntimeconfig.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\5\C#\obj\Debug\net10.0\ref\PlacaMercosul.dll

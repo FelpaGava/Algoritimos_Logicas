@@ -1,0 +1,14 @@
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\bin\Debug\net10.0\CalculoSalario.exe
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\bin\Debug\net10.0\CalculoSalario.deps.json
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\bin\Debug\net10.0\CalculoSalario.runtimeconfig.json
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\bin\Debug\net10.0\CalculoSalario.dll
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\bin\Debug\net10.0\CalculoSalario.pdb
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\obj\Debug\net10.0\CalculoSalario.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\obj\Debug\net10.0\CalculoSalario.AssemblyInfoInputs.cache
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\obj\Debug\net10.0\CalculoSalario.AssemblyInfo.cs
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\obj\Debug\net10.0\CalculoSalario.csproj.CoreCompileInputs.cache
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\obj\Debug\net10.0\CalculoSalario.dll
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\obj\Debug\net10.0\refint\CalculoSalario.dll
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\obj\Debug\net10.0\CalculoSalario.pdb
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\obj\Debug\net10.0\CalculoSalario.genruntimeconfig.cache
+D:\PROJETOS\Felipe\Algoritimos_Logicas\1\C#\obj\Debug\net10.0\ref\CalculoSalario.dll

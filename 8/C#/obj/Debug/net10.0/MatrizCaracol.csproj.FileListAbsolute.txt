@@ -1,0 +1,14 @@
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\bin\Debug\net10.0\MatrizCaracol.exe
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\bin\Debug\net10.0\MatrizCaracol.deps.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\bin\Debug\net10.0\MatrizCaracol.runtimeconfig.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\bin\Debug\net10.0\MatrizCaracol.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\bin\Debug\net10.0\MatrizCaracol.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\obj\Debug\net10.0\MatrizCaracol.GeneratedMSBuildEditorConfig.editorconfig
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\obj\Debug\net10.0\MatrizCaracol.AssemblyInfoInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\obj\Debug\net10.0\MatrizCaracol.AssemblyInfo.cs
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\obj\Debug\net10.0\MatrizCaracol.csproj.CoreCompileInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\obj\Debug\net10.0\MatrizCaracol.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\obj\Debug\net10.0\refint\MatrizCaracol.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\obj\Debug\net10.0\MatrizCaracol.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\obj\Debug\net10.0\MatrizCaracol.genruntimeconfig.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\8\C#\obj\Debug\net10.0\ref\MatrizCaracol.dll

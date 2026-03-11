@@ -1,0 +1,14 @@
+D:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\obj\Debug\net10.0\LogicaCSharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\obj\Debug\net10.0\LogicaCSharp.AssemblyInfoInputs.cache
+D:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\obj\Debug\net10.0\LogicaCSharp.AssemblyInfo.cs
+D:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\obj\Debug\net10.0\LogicaCSharp.csproj.CoreCompileInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\bin\Debug\net10.0\LogicaCSharp.exe
+d:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\bin\Debug\net10.0\LogicaCSharp.deps.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\bin\Debug\net10.0\LogicaCSharp.runtimeconfig.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\bin\Debug\net10.0\LogicaCSharp.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\bin\Debug\net10.0\LogicaCSharp.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\obj\Debug\net10.0\LogicaCSharp.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\obj\Debug\net10.0\refint\LogicaCSharp.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\obj\Debug\net10.0\LogicaCSharp.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\obj\Debug\net10.0\LogicaCSharp.genruntimeconfig.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\2\C#\obj\Debug\net10.0\ref\LogicaCSharp.dll

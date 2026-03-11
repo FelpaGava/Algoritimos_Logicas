@@ -1,0 +1,14 @@
+d:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\obj\Debug\net10.0\PatoComChapeu.GeneratedMSBuildEditorConfig.editorconfig
+d:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\obj\Debug\net10.0\PatoComChapeu.AssemblyInfoInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\obj\Debug\net10.0\PatoComChapeu.AssemblyInfo.cs
+d:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\obj\Debug\net10.0\PatoComChapeu.csproj.CoreCompileInputs.cache
+D:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\bin\Debug\net10.0\PatoComChapeu.exe
+D:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\bin\Debug\net10.0\PatoComChapeu.deps.json
+D:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\bin\Debug\net10.0\PatoComChapeu.runtimeconfig.json
+D:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\bin\Debug\net10.0\PatoComChapeu.dll
+D:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\bin\Debug\net10.0\PatoComChapeu.pdb
+D:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\obj\Debug\net10.0\PatoComChapeu.dll
+D:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\obj\Debug\net10.0\refint\PatoComChapeu.dll
+D:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\obj\Debug\net10.0\PatoComChapeu.pdb
+D:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\obj\Debug\net10.0\PatoComChapeu.genruntimeconfig.cache
+D:\PROJETOS\Felipe\Algoritimos_Logicas\12\C#\obj\Debug\net10.0\ref\PatoComChapeu.dll

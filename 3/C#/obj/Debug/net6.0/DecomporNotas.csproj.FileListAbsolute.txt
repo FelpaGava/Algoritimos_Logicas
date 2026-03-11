@@ -1,0 +1,14 @@
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\bin\Debug\net6.0\DecomporNotas.exe
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\bin\Debug\net6.0\DecomporNotas.deps.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\bin\Debug\net6.0\DecomporNotas.runtimeconfig.json
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\bin\Debug\net6.0\DecomporNotas.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\bin\Debug\net6.0\DecomporNotas.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\obj\Debug\net6.0\DecomporNotas.GeneratedMSBuildEditorConfig.editorconfig
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\obj\Debug\net6.0\DecomporNotas.AssemblyInfoInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\obj\Debug\net6.0\DecomporNotas.AssemblyInfo.cs
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\obj\Debug\net6.0\DecomporNotas.csproj.CoreCompileInputs.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\obj\Debug\net6.0\DecomporNotas.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\obj\Debug\net6.0\refint\DecomporNotas.dll
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\obj\Debug\net6.0\DecomporNotas.pdb
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\obj\Debug\net6.0\DecomporNotas.genruntimeconfig.cache
+d:\PROJETOS\Felipe\Algoritimos_Logicas\3\C#\obj\Debug\net6.0\ref\DecomporNotas.dll
